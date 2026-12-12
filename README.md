@@ -7,7 +7,7 @@
   <table align="center">
     <tr>
       <th scope="col">Mines Prediction App</th>
-      <th scope="col">04/ 09 / 2025</th>
+      <th scope="col">12/ 12 / 2026</th>
       <th scope="col"><a href='https://t.me/Minespredictorx'>Download</a></th>
     </tr>
   </table>
